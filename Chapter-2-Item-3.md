@@ -18,6 +18,6 @@ Note: To make a singleton class that uses either of these approaches serializabl
 3. Way: implement a singleton is to declare a single element enum [Example code](https://github.com/alperenp/Effective-Java/blob/master/Chapter2Item3/src/singer/Elvis3.java)
 Similar to public field approach (way 1) but more concise, provides serialization machinery for free and provides an ironclad guarantee against multiple instantiation, even in the face of sophisticated serialization or reflection attacks.
 
-Note: Single element enum type is often the best way to implement a singleton. However you cannot use this approach if your singleton must extend superclass other than Enum
+Note: Single element enum type is often the best way to implement a singleton. However you cannot use this approach if your singleton must extend superclass other than `Enum`
 
 
